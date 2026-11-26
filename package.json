@@ -62,7 +62,7 @@
     }
   },
   "license": "UNLICENSED",
-  "name": "api-gateway",
+  "name": "poc-nestjs-federated-graphql",
   "private": true,
   "scripts": {
     "build": "nest build",

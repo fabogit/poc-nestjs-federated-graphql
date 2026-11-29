@@ -1,4 +1,4 @@
-# poc-nestjs-federated-graphql
+# nestjs-federated-graphql
 
 > A distributed GraphQL architecture built with NestJS monorepo, orchestrating independent microservices into a unified supergraph using Apollo Federation v2 and custom context propagation.
 
@@ -8,7 +8,7 @@
 
 ## 📌 Architecture & Overview
 
-`nestjs-microservices-graphql` demonstrates a decoupled, schema-first microservices architecture orchestrated via Apollo Federation v2. Rather than routing client requests through multiple disparate GraphQL endpoints or an ad-hoc REST/gRPC translation layer, the system provides a single entry point—the **API Gateway**—which dynamically composes subgraph schemas from federated backend services (`users` and `posts`) into a cohesive supergraph schema.
+`nestjs-federated-graphql` demonstrates a decoupled, schema-first microservices architecture orchestrated via Apollo Federation v2. Rather than routing client requests through multiple disparate GraphQL endpoints or an ad-hoc REST/gRPC translation layer, the system provides a single entry point—the **API Gateway**—which dynamically composes subgraph schemas from federated backend services (`users` and `posts`) into a cohesive supergraph schema.
 
 * **Context:** Architectural proof-of-concept (PoC) demonstrating federated GraphQL boundaries, cross-service entity resolution, and authentication header propagation across independent NestJS microservices managed within a single monorepo.
 * **Key Patterns:**
@@ -20,7 +20,7 @@
 ### Monorepo Structure
 
 ```
-nestjs-microservices-graphql/
+nestjs-federated-graphql/
 ├── apps/
 │   ├── api-gateway/            # Supergraph Gateway (Port 3000)
 │   │   ├── src/
